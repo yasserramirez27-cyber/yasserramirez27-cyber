@@ -13,7 +13,7 @@
 ### ⭐ About me
 
 Estudiante de **Ingeniería de Sistemas** en la UNSCH (Ayacucho, Perú) y técnico al frente de **INGenio TEC**.
-Me gusta convertir cables en soluciones y código en ideas que funcionan.
+
 
 - 🔌 Técnico en electrónica y electricidad
 - 📊 Análisis de datos con SQL Server y Power BI
