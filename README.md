@@ -12,7 +12,7 @@
 
 ### ⭐ About me
 
-Estudiante de **Ingeniería de Sistemas** en la UNSCH (Ayacucho, Perú) y técnico al frente de **INGenio TEC**.
+Estudiante de **Ingeniería de Sistemas** en la UNSCH (Ayacucho, Perú) y técnico de **INGenio TEC**.
 
 
 - 🔌 Técnico en electrónica y electricidad
